@@ -1,0 +1,10 @@
+.header{
+    background-color: rgb(149, 105, 211);
+    min-height: 20vh;
+}
+.header-text{
+    text-align: center;
+}
+.content{
+background-color: rgb(240, 176, 198);
+}
